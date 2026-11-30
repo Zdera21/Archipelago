@@ -9,7 +9,7 @@ chapter_one_table: Dict[str, LegendOfDragoonItemData] = {
     "Dark Dragoon Spirit": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20007, IC.progression),
     "Prison Key": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20011, IC.progression),
     "Axe from the Shack": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20012, IC.progression),
-    "Good Spirits": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20013, IC.useful),
+    "Good Spirits": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20013, IC.progression),
     "Water Bottle": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20015, IC.progression),
     "Life Water": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20016, IC.progression),
     "Magic Oil": LegendOfDragoonItemData(ItemCategory.GOOD, 108_20017, IC.progression),
