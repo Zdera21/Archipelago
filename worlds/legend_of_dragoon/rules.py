@@ -338,7 +338,7 @@ def set_chapter_one_addition_unlock_rules(world):
     albert_spinning_cane = world.get_location("Albert - Spinning Cane Unlock")
     albert_rod_typhoon = world.get_location("Albert - Rod Typhoon Unlock")
     albert_gust_of_wind_dance = world.get_location("Albert - Gust Of Wind Dance Unlock")
-    haschel_flurry_of_styx = world.get_location("Haschel - Flurry of Styx Unlock")
+    haschel_ferry_of_styx = world.get_location("Haschel - Ferry of Styx Unlock")
 
     world.set_rule(dart_burning_rush, Has("Kongol 1"))
     world.set_rule(dart_crush_dance, Has("Dragoon Doel"))
@@ -349,7 +349,7 @@ def set_chapter_one_addition_unlock_rules(world):
     world.set_rule(albert_spinning_cane, Has("Axe from the Shack"))
     world.set_rule(albert_rod_typhoon, Has("Kongol 1"))
     world.set_rule(albert_gust_of_wind_dance, Has("Shirley"))
-    world.set_rule(haschel_flurry_of_styx, Has("Dragoon Doel"))
+    world.set_rule(haschel_ferry_of_styx, Has("Dragoon Doel"))
 
 
 def set_chapter_two_addition_unlock_rules(world):
@@ -421,7 +421,7 @@ def set_chapter_four_addition_unlock_rules(world):
         world.set_rule(demons_dance,
                        HasAll("Rose Whip Smack", "Rose More and More", "Rose Hard Blade", "Grand Jewel"))
         world.set_rule(omni_sweep,
-                       HasAll("Haschel Double Punch", "Haschel Flurry of Styx", "Haschel Summon 4 Gods",
+                       HasAll("Haschel Double Punch", "Haschel Ferry of Styx", "Haschel Summon 4 Gods",
                               "Haschel 5-Ring Shattering", "Haschel Hex Hammer", "Grand Jewel"))
         world.set_rule(bone_crush,
                        HasAll("Kongol Pursuit", "Kongol Inferno", "Grand Jewel"))

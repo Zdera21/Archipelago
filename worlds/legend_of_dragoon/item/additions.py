@@ -33,7 +33,7 @@ rose_additions_table: Dict[str, LegendOfDragoonItemData] = {
 
 haschel_additions_table: Dict[str, LegendOfDragoonItemData] = {
     "Haschel Double Punch": LegendOfDragoonItemData(ItemCategory.ADDITION, 108_30021, IC.progression),
-    "Haschel Flurry of Styx": LegendOfDragoonItemData(ItemCategory.ADDITION, 108_30022, IC.progression),
+    "Haschel Ferry of Styx": LegendOfDragoonItemData(ItemCategory.ADDITION, 108_30022, IC.progression),
     "Haschel Summon 4 Gods": LegendOfDragoonItemData(ItemCategory.ADDITION, 108_30023, IC.progression),
     "Haschel 5-Ring Shattering": LegendOfDragoonItemData(ItemCategory.ADDITION, 108_30024, IC.progression),
     "Haschel Hex Hammer": LegendOfDragoonItemData(ItemCategory.ADDITION, 108_30025, IC.progression),
@@ -113,7 +113,7 @@ chapter_addition_order: dict[int, list[str]] = {
         "Albert Gust Of Wind Dance",
         "Albert Flower Storm",
         "Haschel Double Punch",
-        "Haschel Flurry of Styx"
+        "Haschel Ferry of Styx"
     ],
     2: [
         "Rose Hard Blade",

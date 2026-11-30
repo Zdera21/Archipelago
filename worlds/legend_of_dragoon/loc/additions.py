@@ -30,7 +30,7 @@ shana_additions_table: Dict[str, str] = {}
 
 haschel_additions_table = dict.fromkeys([
     "Double Punch",
-    "Flurry of Styx",
+    "Ferry of Styx",
     "Summon 4 Gods",
     "5-Ring Shattering",
     "Hex Hammer",
@@ -95,7 +95,7 @@ chapter_unlock_order: dict[int, list[str]] = {
         "Albert - Spinning Cane Unlock",
         "Albert - Rod Typhoon Unlock",
         "Albert - Gust Of Wind Dance Unlock",
-        "Haschel - Flurry of Styx Unlock",
+        "Haschel - Ferry of Styx Unlock",
     ],
     2: [
         "Rose - Hard Blade Unlock",
